@@ -23,6 +23,9 @@ $html = [IO.File]::ReadAllText((Join-Path $root 'index.html'), [Text.Encoding]::
 $fotos = [regex]::Matches($html, 'assets/fotos/([\w\-]+\.jpg)') | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique
 foreach ($f in $fotos) { Copy-Item -LiteralPath (Join-Path $root "assets\fotos\$f") -Destination (Join-Path $dist 'assets\fotos') }
 
+# Logo e favicon
+Copy-Item -LiteralPath (Join-Path $root 'assets\logo') -Destination (Join-Path $dist 'assets') -Recurse
+
 # Confere se todo css/js ligado no index existe no dist
 $faltando = [regex]::Matches($html, '(?:href|src)="((?:css|js)/[^"?]+)') | ForEach-Object { $_.Groups[1].Value } |
   Where-Object { -not (Test-Path -LiteralPath (Join-Path $dist $_)) }

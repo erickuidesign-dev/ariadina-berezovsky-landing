@@ -22,8 +22,9 @@
 /* ---------- Colunas ---------- */
 .foot__grid { display: grid; grid-template-columns: 1.3fr .8fr 1fr 1.2fr; gap: clamp(28px, 4vw, 56px); padding: clamp(44px, 6vw, 72px) 0 clamp(36px, 5vw, 56px); }
 .foot__brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.foot__brand svg { width: 42px; height: 42px; fill: var(--surface-soft); transition: transform .5s var(--ease-spring); }
-.foot__brand:hover svg { transform: rotate(-14deg) scale(1.12); }
+.foot__badge { display: grid; place-items: center; flex: none; width: 68px; height: 68px; border-radius: 50%; background: var(--surface-soft); transition: transform .5s var(--ease-spring); }
+.foot__badge img { width: 52px; height: auto; }
+.foot__brand:hover .foot__badge { transform: rotate(-8deg) scale(1.08); }
 .foot__brand b { display: block; font-family: var(--font-display); font-weight: 600; font-size: 24px; line-height: 1.1; }
 .foot__brand small { display: block; margin-top: 3px; font-size: 13px; color: color-mix(in srgb, var(--on-accent) 78%, transparent); }
 .foot__about { margin: 18px 0 0; max-width: 34ch; font-size: 16px; line-height: 1.6; color: color-mix(in srgb, var(--on-accent) 86%, transparent); }
@@ -59,7 +60,7 @@
 }
 @keyframes pawStep { from { opacity: 0; transform: translateX(-14px) scale(.6); } to { opacity: .85; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
-  .foot__brand svg, .foot__top span, .foot__links a, .foot__info a { transition: none; }
+  .foot__badge, .foot__top span, .foot__links a, .foot__info a { transition: none; }
 }
 
 /* ---------- Responsivo ---------- */
