@@ -42,6 +42,10 @@
 @media (prefers-reduced-motion: no-preference) {
   .js .about [data-rv5] { opacity: 0; transform: translateY(28px); }
   .js .about [data-rv5].is-in { animation: rise .9s var(--ease) both; animation-delay: calc(var(--k, 0) * 150ms); }
+  /* Selo e foto em círculo flutuam como os cartões da hero (@keyframes float, landing.css) */
+  .about__badge { animation: float 6.5s ease-in-out infinite; transition: scale .35s var(--ease-spring); }
+  .about__badge:hover { scale: 1.06; }
+  .about__ph--pet { animation: float 6.5s ease-in-out -3.2s infinite; }
   .about__ph img { transition: transform .9s var(--ease); }
   .about__ph:hover img { transform: scale(1.05); }
 }
@@ -53,6 +57,11 @@
   .about__intro { max-width: none; padding: 28px 24px 8px; }
   .about__grid { grid-template-columns: 1fr; }
   .about__pics { max-width: 460px; }
+}
+/* Celular: o bloco usa a cor do topo da foto e o recorte 5:7 deixa a Ariadina no centro */
+@media (max-width: 600px) {
+  .about__hero { background: #F2C3CC; }
+  .about__hero img { aspect-ratio: 5 / 7; object-position: 100% 0; -webkit-mask-image: linear-gradient(transparent, #000 9%); mask-image: linear-gradient(transparent, #000 9%); }
 }
 @media (max-width: 560px) {
   .about__facts { grid-template-columns: 1fr; }

@@ -156,7 +156,7 @@
 
 @media (max-width: 960px) {
   .booking__grid { grid-template-columns: 1fr; }
-  .sum { position: static; order: -1; }
+  .sum { position: static; }
 }
 
 @media (max-width: 600px) {

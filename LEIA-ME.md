@@ -91,7 +91,7 @@ Antes de publicar:
 | `js/icons.js` | Injeta o sprite de ícones (gerado) |
 | `assets/fotos/` | Fotos da Ariadina geradas no Flow (Nano Banana 2.1) a partir de 3 fotos reais dela, com a roupa nos tons do site |
 | `assets/fotos-antigas-ia/` | Cópia das 4 fotos antigas (veterinária ruiva genérica). Não é usada no site, pode apagar depois da aprovação |
-| `assets/logo/` | Logo em SVG (`logo.svg`, topo e rodapé) e `favicon.svg`, vetorizados da carteira de vacinação |
+| `assets/logo/` | Logo em SVG: `logo.svg` (topo), `logo-claro.svg` (rodapé, sobre o caramelo) e `favicon.svg`, vetorizados da carteira de vacinação |
 | `assets/pets/` | Foto de golden e gato |
 | `assets/icons/` | 30 ícones em SVG e `sprite.svg` |
 | `tools/gen-icons.js` | Fonte única dos ícones. Edite e rode `node tools/gen-icons.js` |
