@@ -17,7 +17,7 @@ window.AB_AGENDA_CONFIG = {
   contato: {
     email: '',        // Ex.: 'contato@exemplo.com.br'
     instagram: '',    // Ex.: '@ariadina.vet'
-    regiao: '',       // Ex.: 'Atendo em Curitiba e região'
+    regiao: 'Atendimento na cidade de São Paulo',  // Ex.: 'Atendo em Curitiba e região'
     crmv: 'CRMV-SP 61370'  // registro profissional exibido no rodapé
   },
 
