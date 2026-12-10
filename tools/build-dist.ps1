@@ -15,6 +15,8 @@ $js  = 'icons', 'como-funciona', 'servicos', 'sobre', 'depoimentos-data', 'faq',
 
 New-Item -ItemType Directory -Path (Join-Path $dist 'css'), (Join-Path $dist 'js'), (Join-Path $dist 'assets\fotos') | Out-Null
 Copy-Item -LiteralPath (Join-Path $root 'index.html') -Destination $dist
+# SEO: robots.txt e sitemap.xml ficam na raiz do site
+foreach ($f in 'robots.txt', 'sitemap.xml') { Copy-Item -LiteralPath (Join-Path $root $f) -Destination $dist }
 foreach ($n in $css) { Copy-Item -LiteralPath (Join-Path $root "css\$n.css") -Destination (Join-Path $dist 'css') }
 foreach ($n in $js)  { Copy-Item -LiteralPath (Join-Path $root "js\$n.js")   -Destination (Join-Path $dist 'js') }
 
