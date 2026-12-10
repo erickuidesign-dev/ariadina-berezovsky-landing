@@ -10,7 +10,7 @@ window.AB_AGENDA_CONFIG = {
 
   // Endereço do script do Google (Apps Script) que devolve os horários ocupados da agenda dela.
   // Termina em /exec. Vazio = o site usa só blockedSlots/blockedDates abaixo. Ver tools/google-agenda/LEIA-ME.md
-  googleAgendaUrl: '',
+  googleAgendaUrl: 'https://script.google.com/macros/s/AKfycbwdL-xCZA1zbRNhKx67XA0E-2OF6lIVFr5xnVMghFokig7PL7K39BoUOhaxME8Au-sYSg/exec',
 
   // Contato mostrado no rodapé. O que ficar vazio não aparece no site. CONFIRMAR com a Ariadina.
   // O WhatsApp do rodapé é o mesmo número configurado acima.
